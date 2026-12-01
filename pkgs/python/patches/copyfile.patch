@@ -1,6 +1,6 @@
 --- src/Modules/posixmodule.c.orig
 +++ src/Modules/posixmodule.c
-@@ -116,7 +116,7 @@
+@@ -119,7 +119,7 @@
  #  include <sys/sendfile.h>       // sendfile()
  #endif
  
@@ -9,18 +9,18 @@
  #  include <copyfile.h>           // fcopyfile()
  #endif
  
-@@ -12155,7 +12155,7 @@
+@@ -12668,7 +12668,7 @@
  #endif /* HAVE_SENDFILE */
  
  
 -#if defined(__APPLE__)
 +#if defined(__APPLE__) && __has_include(<copyfile.h>)
  /*[clinic input]
+ @permit_long_summary
  os._fcopyfile
- 
-@@ -18048,7 +18048,7 @@
- #endif
- #endif  /* HAVE_EVENTFD && EFD_CLOEXEC */
+@@ -18666,7 +18666,7 @@
+     /* STATX_ATTR_* constants are in the stat module */
+ #endif /* HAVE_STATX */
  
 -#if defined(__APPLE__)
 +#if defined(__APPLE__) && defined(COPYFILE_DATA)
@@ -29,7 +29,7 @@
      if (PyModule_AddIntConstant(m, "_COPYFILE_ACL", COPYFILE_ACL)) return -1;
 --- src/Modules/clinic/posixmodule.c.h.orig
 +++ src/Modules/clinic/posixmodule.c.h
-@@ -8303,7 +8303,7 @@
+@@ -8380,7 +8380,7 @@
  
  #endif /* defined(HAVE_SENDFILE) && !defined(__APPLE__) && !(defined(__FreeBSD__) || defined(__DragonFly__)) */
  

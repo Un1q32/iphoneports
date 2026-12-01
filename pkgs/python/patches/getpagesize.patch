@@ -1,6 +1,6 @@
 --- src/Python/remote_debug.h.orig
 +++ src/Python/remote_debug.h
-@@ -77,6 +77,9 @@
+@@ -94,6 +94,9 @@
  #include <sys/stat.h>
  #include <sys/types.h>
  #include <unistd.h>

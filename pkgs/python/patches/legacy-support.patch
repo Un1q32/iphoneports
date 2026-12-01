@@ -10,7 +10,7 @@
  #include "Python.h"
  
  #ifdef __VXWORKS__
-@@ -453,11 +456,6 @@
+@@ -481,11 +484,6 @@
  
  #include <mach/mach.h>
  
@@ -22,7 +22,7 @@
  
  #ifdef HAVE_BUILTIN_AVAILABLE
  #  define HAVE_FSTATAT_RUNTIME __builtin_available(macOS 10.10, iOS 8.0, *)
-@@ -13482,7 +13480,6 @@
+@@ -14043,7 +14041,6 @@
          flags |= ST_NOSUID;
      }
  
