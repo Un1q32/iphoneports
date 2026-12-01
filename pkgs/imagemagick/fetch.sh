@@ -1,8 +1,8 @@
 #!/bin/sh
 . ../../files/dllib.sh
-ver='7.1.2-35'
+ver='7.1.2-36'
 dlsrc \
     "https://github.com/ImageMagick/ImageMagick/archive/refs/tags/$ver.tar.gz" \
     "imagemagick-$ver.tar.gz" \
-    40b6fefa88fe16ca5a4b3d3db5133eaebfb0157f21f98530bde8aec5dd5b0776 \
+    5ba807e38a6bcb7c3c96a166485e270c5017aaa6b166f0440dc4b2badf6e6167 \
     "ImageMagick-$ver"
