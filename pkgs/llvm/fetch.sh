@@ -1,10 +1,10 @@
 #!/bin/sh
 . ../../files/dllib.sh
-ver='23.1.6'
+ver='23.1.7'
 dlsrc \
     "https://github.com/llvm/llvm-project/archive/refs/tags/llvmorg-$ver.tar.gz" \
     "llvm-$ver.tar.gz" \
-    66b37a51976c46ad86f49a2304c4dfd64be971f858846dfffaa8a32632474bb8 \
+    c1ae583704cd0dbe66cc4face8b5ce4c1a0e2424cc019812cea5c2fb739ccea2 \
     "llvm-project-llvmorg-$ver"
 
 if [ "$_PKGNAME" = 'compiler-rt' ]; then
