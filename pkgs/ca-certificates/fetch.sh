@@ -2,9 +2,9 @@
 . ../../files/dllib.sh
 rm -rf "$_DESTDIR" "$_SRCDIR"
 mkdir -p "$_SRCDIR"
-ver='2026-10-20'
+ver='2026-12-03'
 dlfile \
     "https://curl.se/ca/cacert-$ver.pem" \
     "cacert-$ver.pem" \
-    796f1389bfea13c0ed78f663b765baaff54a508e5483786bd6ece73c5e3e3cbe
+    e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12
 cp "$_DLCACHE/cacert-$ver.pem" "$_SRCDIR/cert.pem"
