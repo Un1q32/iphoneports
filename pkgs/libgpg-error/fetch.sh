@@ -1,11 +1,8 @@
 #!/bin/sh
-rm -rf "$_DESTDIR" "$_SRCDIR"
-ver='1.61'
-if [ ! -f "$_DLCACHE/libgpg-error-$ver.tar.gz" ] ||
-    [ "$(sha256sum "$_DLCACHE/libgpg-error-$ver.tar.gz" | awk '{print $1}')" != "d856f3582d31fd754afe876abf6f269e4f2f4e75c7ca2047971fb6e9b1d6e552" ]; then
-    printf "Downloading source...\n"
-    curl -L -# -o "$_DLCACHE/libgpg-error-$ver.tar.gz" "https://github.com/gpg/libgpg-error/archive/refs/tags/libgpg-error-$ver.tar.gz" || exit 1
-fi
-printf "Unpacking source...\n"
-tar -C "$_TMP" -xf "$_DLCACHE/libgpg-error-$ver.tar.gz"
-mv "$_TMP"/libgpg-error-* "$_SRCDIR"
+. ../../files/dllib.sh
+ver='1.62'
+dlsrc \
+    "https://github.com/gpg/libgpg-error/archive/refs/tags/libgpg-error-$ver.tar.gz" \
+    "libgpg-error-$ver.tar.gz" \
+    63a1b051a649439599a5e4bb97ef18db569442f3c32f78186931dc751af9afc4 \
+    "libgpg-error-libgpg-error-$ver"
