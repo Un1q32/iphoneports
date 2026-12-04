@@ -5,10 +5,10 @@
 cd "$_SRCDIR"
 
 case $_CPU in
-    (arm64*)        cpu=aarch64 ;;
-    (arm*)          cpu=arm     ;;
-    (ppc*|powerpc*) cpu=i386    ;;
-    (x86_64*)       cpu=x86_64  ;;
+    (arm64*)             cpu=aarch64 ;;
+    (arm*)               cpu=arm     ;;
+    (ppc*|powerpc*|i386) cpu=i386    ;;
+    (x86_64*)            cpu=x86_64  ;;
     (*)
         printf 'Unknown architecture\n'
         exit 1
