@@ -10,7 +10,7 @@
  install(TARGETS apt-pkg LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR})
 --- src/apt-pkg/contrib/fileutl.cc.orig
 +++ src/apt-pkg/contrib/fileutl.cc
-@@ -1869,12 +1869,12 @@
+@@ -1872,12 +1872,12 @@
  	 // Drain compressed buffer as far as possible.
  	 ZSTD_inBuffer in = {
  	    .src = zstd_buffer.get(),
@@ -25,7 +25,7 @@
  	    .pos = 0,
  	 };
  
-@@ -1912,7 +1912,7 @@
+@@ -1915,7 +1915,7 @@
        };
        ZSTD_inBuffer in = {
  	 .src = From,
@@ -36,7 +36,7 @@
  
 --- src/apt-pkg/deb/dpkgpm.cc.orig
 +++ src/apt-pkg/deb/dpkgpm.cc
-@@ -1772,8 +1772,6 @@
+@@ -1771,8 +1771,6 @@
     bool dpkgMultiArch = _system->MultiArchSupported();
     bool dpkgProtectedField = debSystem::AssertFeature("protected-field");
  
@@ -45,7 +45,7 @@
  
     // Tell the progress that its starting and fork dpkg
     d->progress->Start(d->master);
-@@ -2166,7 +2164,6 @@
+@@ -2165,7 +2163,6 @@
        }
     }
     // dpkg is done at this point
@@ -95,8 +95,8 @@
 -
  find_package(XXHASH REQUIRED)
  
- # Mount()ing and stat()ing and friends
-@@ -256,7 +238,6 @@
+ find_package(json-c REQUIRED)
+@@ -259,7 +241,6 @@
  add_subdirectory(dselect)
  add_subdirectory(ftparchive)
  add_subdirectory(methods)

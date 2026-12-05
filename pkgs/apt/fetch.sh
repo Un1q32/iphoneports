@@ -1,10 +1,10 @@
 #!/bin/sh
 . ../../files/dllib.sh
-ver='3.3.8'
+ver='3.3.9'
 dlsrc \
     "https://salsa.debian.org/apt-team/apt/-/archive/$ver/apt-$ver.tar.bz2" \
     "apt-$ver.tar.bz2" \
-    c61e7ae1117d6be89464a78e1f70bde5f181d086c50fe1df1f79b8f9ac12eb3d \
+    a48f3c3989d50bc130bf5045a715ebccc8a441f1e2f982ae0adf2380d21a7279 \
     "apt-$ver"
 mkdir -p "$_SRCDIR/iphoneports-bin"
 dlfile \

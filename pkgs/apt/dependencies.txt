@@ -7,3 +7,4 @@ zstd
 bzip2
 zlib
 libc++
+json-c
