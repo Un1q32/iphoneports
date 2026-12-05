@@ -663,7 +663,7 @@ main() {
 
         (bootstrap)
             depcheck
-            pkgs='base bzip2 ca-certificates coreutils dash bash diffutils dpkg gmp grep gtar gzip less libmd openssl ncurses pcre2 readline sed xz zlib zstd lz4 xxhash apt berkeleydb libc++'
+            pkgs='base bzip2 ca-certificates coreutils dash bash diffutils dpkg gmp grep gtar gzip less libmd openssl ncurses pcre2 readline sed xz zlib zstd lz4 xxhash apt json-c berkeleydb libc++'
             for pkg in $pkgs; do
                 build "$pkg" || error "Failed to build package: $pkg"
             done
