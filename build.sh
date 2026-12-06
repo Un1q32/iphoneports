@@ -2,6 +2,7 @@
 # shellcheck disable=2030,2031,2034
 
 defaulttarget='armv6-apple-ios2'
+defaultprefix='/var/usr'
 
 [ -f defaulttarget.txt ] && IFS= read -r defaulttarget < defaulttarget.txt
 
@@ -22,6 +23,10 @@ fi
 case "$*" in
     (*--target=*) _TRIPLE="$*" ; _TRIPLE="${_TRIPLE#*--target=}" ; export _TRIPLE="${_TRIPLE%% *}" ;;
     (*) export _TRIPLE="$defaulttarget" ;;
+esac
+case "$*" in
+    (*--prefix=*) _PREFIX="$*" ; _PREFIX="${_PREFIX#*--prefix=}" ; export _PREFIX="${_PREFIX%% *}" ;;
+    (*) export _PREFIX="$defaultprefix" ;;
 esac
 
 if [ -f "files/pkglock-$_TRIPLE" ]; then
@@ -324,8 +329,6 @@ _OSVER=__ENVIRONMENT_OS_VERSION_MIN_REQUIRED__
     eval 'export "CARGO_TARGET_${rusttargetupper}_LINKER"="$_TARGET-cc"'
 
     export CARGO_HOME="$bsroot/files/cargo"
-
-    export _PREFIX="/var/usr"
 
     export _MAKE _REALPATH _SUBSYSTEM _SUBSYSTEMVER _CPU _DPKGARCH _MACVER _ENTITLEMENTS _OSVER
 }
