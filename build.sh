@@ -448,7 +448,7 @@ _buildfunc() {
         for header in $(cd "$bsroot/compat/$func/headers" 2>/dev/null && find . -type f); do
             [ -e "$bsroot/compat/$func/headers/$header" ] || continue
             pfx="$_PREFIX"
-            [ "$pfx" = '/usr' ] && pfx='/usr/local'
+            [ "$pfx" = '/' ] && pfx='/usr/local'
             if ! [ -f "${_SDK}${pfx}/include/$header" ]; then
                 mkdir -p "${_SDK}${pfx}/include/${header%/*}"
                 printf '%s\n' \

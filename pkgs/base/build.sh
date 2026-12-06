@@ -24,4 +24,9 @@ for link in apt-cache apt-cdrom apt-config apt-extracttemplates apt-ftparchive a
 done
 )
 
-builddeb
+mkdir -p "$_SRCDIR"
+cp -a DEBIAN "$_SRCDIR"
+sed -i "s|@PREFIX@|$_PREFIX|g" "$_SRCDIR/DEBIAN/postinst"
+sed -i "s|@PREFIX@|$_PREFIX|g" "$_SRCDIR/DEBIAN/postrm"
+
+debian="$_SRCDIR/DEBIAN" builddeb
