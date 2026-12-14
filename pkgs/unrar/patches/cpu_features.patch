@@ -1,6 +1,6 @@
 --- src/system.cpp.orig
 +++ src/system.cpp
-@@ -229,18 +229,18 @@
+@@ -263,18 +263,18 @@
      if ((CPUInfo[3] & 0x2000000)!=0)
        return SSE_SSE;
    }
@@ -28,7 +28,7 @@
  #endif
 --- src/rijndael.cpp.orig
 +++ src/rijndael.cpp
-@@ -111,8 +111,10 @@
+@@ -122,8 +122,10 @@
    }
    else
      AES_NI=false;

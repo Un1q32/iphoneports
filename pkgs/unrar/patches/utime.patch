@@ -1,6 +1,6 @@
 --- src/os.hpp.orig
 +++ src/os.hpp
-@@ -222,7 +222,13 @@
+@@ -225,7 +225,13 @@
  #endif
  
  // Unlike Apple x64, utimensat shall be available in all Apple M1 systems.
