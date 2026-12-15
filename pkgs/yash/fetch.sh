@@ -1,11 +1,8 @@
 #!/bin/sh
-rm -rf "$_DESTDIR" "$_SRCDIR"
-ver='2.61'
-if [ ! -f "$_DLCACHE/yash-$ver.tar.gz" ] ||
-    [ "$(sha256sum "$_DLCACHE/yash-$ver.tar.gz" | awk '{print $1}')" != "06401f8abfad7ac3bdbce66ccda2c37878fa103a53a3c3ed35e386f2514dd9bd" ]; then
-    printf "Downloading source...\n"
-    curl -L -# -o "$_DLCACHE/yash-$ver.tar.gz" "https://github.com/magicant/yash/archive/refs/tags/$ver.tar.gz" || exit 1
-fi
-printf "Unpacking source...\n"
-tar -C "$_TMP" -xf "$_DLCACHE/yash-$ver.tar.gz"
-mv "$_TMP"/yash-* "$_SRCDIR"
+. ../../files/dllib.sh
+ver='2.62'
+dlsrc \
+    "https://github.com/magicant/yash/archive/refs/tags/$ver.tar.gz" \
+    "yash-$ver.tar.gz" \
+    c42f8f34f644ef7109f88c6f88deb4d58308db1b4b10cf360ec8c7d31f0d5f1e \
+    "yash-$ver"
