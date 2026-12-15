@@ -1,11 +1,8 @@
 #!/bin/sh
-rm -rf "$_DESTDIR" "$_SRCDIR"
-ver='1.9.7'
-if [ ! -f "$_DLCACHE/libgit2-$ver.tar.gz" ] ||
-    [ "$(sha256sum "$_DLCACHE/libgit2-$ver.tar.gz" | awk '{print $1}')" != "1a4fbe7589e814777ae76b64734ad80f4ecad22cd33a22682a2aaea4ae5375e7" ]; then
-    printf "Downloading source...\n"
-    curl -L -# -o "$_DLCACHE/libgit2-$ver.tar.gz" "https://github.com/libgit2/libgit2/archive/refs/tags/v$ver.tar.gz" || exit 1
-fi
-printf "Unpacking source...\n"
-tar -C "$_TMP" -xf "$_DLCACHE/libgit2-$ver.tar.gz"
-mv "$_TMP"/libgit2-* "$_SRCDIR"
+. ../../files/dllib.sh
+ver='1.9.8'
+dlsrc \
+    "https://github.com/libgit2/libgit2/archive/refs/tags/v$ver.tar.gz" \
+    "libgit2-$ver.tar.gz" \
+    392a850a06ae1810364c0bbdf0c7c25c969a0b9191455a44c256b8c65d4fa4ff \
+    "libgit2-$ver"
