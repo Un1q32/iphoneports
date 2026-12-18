@@ -1,8 +1,8 @@
 #!/bin/sh
 . ../../files/dllib.sh
-ver='3.2.1'
+ver='3.2.2'
 dlsrc \
     "https://github.com/libjpeg-turbo/libjpeg-turbo/archive/refs/tags/$ver.tar.gz" \
     "libjpeg-turbo-$ver.tar.gz" \
-    6f5819c51649bce2571a23b1b0cd41eae2f57fc3f8908c7ec9e7047efb65ca13 \
+    4472c52069c5e42ceb073ecf56cfb88c832227c7e04a6d2b53fe32cd47c7e4d9 \
     "libjpeg-turbo-$ver"
