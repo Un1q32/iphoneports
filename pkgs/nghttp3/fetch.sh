@@ -1,8 +1,8 @@
 #!/bin/sh
 . ../../files/dllib.sh
-ver='1.19.0'
+ver='1.20.0'
 dlsrc \
     "https://github.com/ngtcp2/nghttp3/releases/download/v$ver/nghttp3-$ver.tar.xz" \
     "nghttp3-$ver.tar.xz" \
-    228e17f5cc3d4de7bfced9912bd09de30e7f45741cc47503cf88d3fa9209e155 \
+    f1a1e398cf4351e9f9949165cb8e5051888762e1c69dc0b0d47deb348d1d7864 \
     "nghttp3-$ver"
