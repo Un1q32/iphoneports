@@ -1,8 +1,8 @@
 #!/bin/sh
 . ../../files/dllib.sh
-ver='1.71.0'
+ver='1.72.0'
 dlsrc \
     "https://github.com/nghttp2/nghttp2/releases/download/v$ver/nghttp2-$ver.tar.xz" \
     "nghttp2-$ver.tar.xz" \
-    c0f55121d88650e4b9227aec28cebaf664d2417ca60fe70be0f8d38829f52116 \
+    19c0d906518f5bdd83d15a682380c5feada51af719ba80060d0d8b770ee7ef6e \
     "nghttp2-$ver"
