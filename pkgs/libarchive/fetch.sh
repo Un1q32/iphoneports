@@ -1,8 +1,8 @@
 #!/bin/sh
 . ../../files/dllib.sh
-ver='3.8.11'
+ver='3.8.12'
 dlsrc \
     "https://www.libarchive.org/downloads/libarchive-$ver.tar.xz" \
     "libarchive-$ver.tar.xz" \
-    a3dc0872b1b39da34dc18ef1b944f0f11ffd37425d70ae04be679279f1cf43d2 \
+    eee4c0cd98fd69ca77fa1d8aaca8fc5ecbb93551f3f577ab4fa81cee86faa950 \
     "libarchive-$ver"
