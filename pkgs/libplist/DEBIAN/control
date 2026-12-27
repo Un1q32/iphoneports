@@ -1,5 +1,5 @@
 Package: iphoneports-libplist
-Version: 2.9.0
+Version: 2.9.1
 Architecture: @DPKGARCH@
 Maintainer: Uniq <joey.t.reinhart@gmail.com>
 Depends: iphoneports-base, iphoneports-libc++
