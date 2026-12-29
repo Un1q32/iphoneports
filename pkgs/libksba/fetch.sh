@@ -1,11 +1,8 @@
 #!/bin/sh
-rm -rf "$_DESTDIR" "$_SRCDIR"
-ver='1.8.0'
-if [ ! -f "$_DLCACHE/libksba-$ver.tar.gz" ] ||
-    [ "$(sha256sum "$_DLCACHE/libksba-$ver.tar.gz" | awk '{print $1}')" != "1ad54e817b85d5a4b0f846a55a762cb086f40681e96e41f410ca88d62148fd3c" ]; then
-    printf "Downloading source...\n"
-    curl -L -# -o "$_DLCACHE/libksba-$ver.tar.gz" "https://github.com/gpg/libksba/archive/refs/tags/libksba-$ver.tar.gz" || exit 1
-fi
-printf "Unpacking source...\n"
-tar -C "$_TMP" -xf "$_DLCACHE/libksba-$ver.tar.gz"
-mv "$_TMP"/libksba-* "$_SRCDIR"
+. ../../files/dllib.sh
+ver='1.9.3'
+dlsrc \
+    "https://gnupg.org/ftp/gcrypt/libksba/libksba-$ver.tar.bz2" \
+    "libksba-$ver.tar.bz2" \
+    56738cd7b2cf8f614dd3e6da5d54108b94c554d902054426ed479b92986c7217 \
+    "libksba-$ver"
